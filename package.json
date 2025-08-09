@@ -1,0 +1,11 @@
+{
+  "name": "banana-game-center",
+  "version": "1.0.0",
+  "main": "server_and_frontend_single_file.js",
+  "scripts": {
+    "start": "node server_and_frontend_single_file.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
